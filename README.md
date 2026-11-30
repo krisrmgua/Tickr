@@ -1,6 +1,6 @@
 # Tickr
 
-Tickr is a stock ticker for the **macOS menu bar** and the **Windows system tray**. It shows a live price for each symbol on your watchlist, in green when the price is up for the day and red when it is down. Click the icon for a dark panel with the watchlist, a small intraday chart per symbol, and optional futures and options from a dashboard you configure.
+Tickr is a stock ticker for the **macOS menu bar** and the **Windows system tray**. It shows a live price for each symbol on your watchlist, in green when the price is up for the day and red when it is down. Click the icon for a dark panel with the watchlist and a small intraday chart per symbol.
 
 Quotes come from Yahoo Finance’s public chart API. No Yahoo key is required.
 
