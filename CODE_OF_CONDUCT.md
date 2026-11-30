@@ -3,7 +3,7 @@
 This project is for a menu-bar app and the people improving it. Be direct, assume good intent, and keep discussion on the code.
 
 - Critique the change, not the person.
-- Do not post API keys, dashboard addresses that contain secrets, or the contents of a positions key file.
+- Do not post a personal watchlist or other private data from the machine that runs Tickr.
 - Harassment, slurs, and personal attacks are not welcome.
 
 Maintainers may edit or hide comments and close issues that break these rules. Report conduct problems through a GitHub issue or by contacting the maintainer.

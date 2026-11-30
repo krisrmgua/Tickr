@@ -19,4 +19,4 @@ labels: bug
 - macOS version:
 - Tickr commit or install date:
 
-Do not paste API keys, private dashboard URLs, or the contents of a positions key file.
+Do not paste a personal watchlist or other private data.

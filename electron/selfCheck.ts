@@ -1,6 +1,6 @@
 /**
  * Offline parse and logic checks (`npm run check`). Imports only `core/`, so it
- * runs under plain Node without Electron, Yahoo, or a dashboard.
+ * runs under plain Node without Electron or Yahoo.
  */
 import {
   chartURL,
