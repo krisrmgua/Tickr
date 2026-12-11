@@ -8,9 +8,9 @@ Open a GitHub issue for a vulnerability in this repository. Describe the behavio
 
 ## What the app stores
 
-UserDefaults domain `com.krsimmons.tickr` (and Electron `prefs.json` under Application Support) holds the watchlist plus rotate, stack, scroll, pastel, and related display settings. Those are settings.
+UserDefaults domain `com.krsimmons.tickr` (macOS only) and Electron `prefs.json` hold the watchlist plus rotate, stack, scroll, pastel, and related display settings. Those are settings. `prefs.json` lives in `~/Library/Application Support/Tickr/` on macOS and `%APPDATA%\Tickr\` on Windows.
 
-Logos downloaded for symbols you add are cached under `~/Library/Application Support/Tickr/logos/`.
+Logos downloaded for symbols you add are cached in `logos/` in that folder (`~/Library/Application Support/Tickr/logos/` on macOS and `%APPDATA%\Tickr\logos\` on Windows).
 
 ## Out of scope
 
