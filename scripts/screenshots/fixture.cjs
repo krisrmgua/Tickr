@@ -20,7 +20,7 @@ module.exports = {
       "stackTwoTickers": true,
       "scrollTickers": false,
       "scrollWidthPoints": 220,
-      "scrollSpeedPointsPerSecond": 30,
+      "scrollSpeedPointsPerSecond": 40,
       "scrollDirection": "rightToLeft",
       "pastelBarColors": true,
       "colorTrayTitle": true,
