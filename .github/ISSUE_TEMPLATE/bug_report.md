@@ -16,7 +16,8 @@ labels: bug
 
 ## Environment
 
-- macOS version:
+- OS and version (macOS / Windows):
+- Tickr version:
 - Tickr commit or install date:
 
 Do not paste a personal watchlist or other private data.
