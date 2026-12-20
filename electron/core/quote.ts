@@ -122,8 +122,3 @@ export function signedChange(value: number, percent: number): string {
 export function statusPrice(q: Quote): string {
   return formatPrice(q.price, q.currency);
 }
-
-/** Fallback when no logo is available: `SOFI $14.15`. */
-export function statusTitle(q: Quote): string {
-  return `${q.symbol} ${statusPrice(q)}`;
-}
