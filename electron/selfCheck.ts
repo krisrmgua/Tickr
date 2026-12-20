@@ -7,7 +7,6 @@ import {
   change,
   parseYahooChart,
   statusPrice,
-  statusTitle,
   type Quote,
 } from "./core/quote";
 import {
@@ -28,9 +27,6 @@ import {
   barSymbols,
   entriesFor,
   rotateStep,
-  scrollCells,
-  scrollFrame,
-  titleText,
 } from "./core/ticker";
 
 let failed = 0;
@@ -67,7 +63,6 @@ check("change negative", quote != null && change(quote) < 0);
 check("intraday closes", JSON.stringify(quote?.intradayCloses) === "[15.2,14.9,14.15]");
 check("market time in ms", quote?.marketTime === 1792006846000);
 check("status price", quote != null && statusPrice(quote) === "$14.15");
-check("status title fallback", quote != null && statusTitle(quote) === "SOFI $14.15");
 check("normalize ticker", normalizeSymbol(" aapl ") === "AAPL");
 check("yahoo news url", yahooNewsURL(" sofi ") === "https://finance.yahoo.com/quote/SOFI/news/");
 check(
@@ -116,12 +111,7 @@ const quotes = new Map<string, Quote>();
 if (quote) quotes.set("SOFI", quote);
 const entries = entriesFor(["SOFI", "AAPL"], quotes);
 check("missing quote placeholder", entries[1].priceText === "—");
-check("plain title", titleText(entries, { omitFirstSymbol: true, color: false }) === " $14.15  AAPL —");
-check("ansi title is red for a down day", titleText(entries, { omitFirstSymbol: false, color: true }).includes("\x1b[31mSOFI $14.15"));
 check("empty watchlist placeholder", entriesFor([], quotes)[0].symbol === "TICKR");
-const cells = scrollCells(entries);
-check("scroll frame width", scrollFrame(cells, 10, 0, false).length === 10);
-check("scroll frame wraps backwards", scrollFrame(cells, 4, -1, false) === " SOF");
 
 const plist = `<?xml version="1.0" encoding="UTF-8"?>
 <plist version="1.0"><dict>

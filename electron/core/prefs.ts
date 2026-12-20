@@ -21,7 +21,7 @@ export interface Prefs {
   scrollSpeedPointsPerSecond: number;
   scrollDirection: ScrollDirection;
   pastelBarColors: boolean;
-  /** macOS tray title in green/red ANSI color. Electron only. */
+  /** Green/red price color in the tray image. Electron only. */
   colorTrayTitle: boolean;
   /** After the logo: `ADBE $246.14` instead of just `$246.14`. Electron only. */
   showTickerSymbol: boolean;
