@@ -147,7 +147,7 @@ To update, `git pull` and run `.\scripts\install.ps1` again. To uninstall, use *
 
 The tray polls Yahoo every 60 seconds. A failed refresh keeps the last good quote and shows the error in orange in the panel.
 
-**macOS** shows the symbol’s logo as the tray image and the price as the title text next to it, for example `$14.15  AAPL $230.10`. When the first symbol has a logo, its ticker text is dropped, as in the Swift app. The title is green or red for the day (**Color the menu-bar price**, on by default). Hover for a tooltip with every symbol’s price and change.
+**macOS** draws the tray as one rendered image, a capsule with the symbol’s logo and price, for example `$14.15  AAPL $230.10`. The native title text is always cleared. When the first symbol has a logo, its ticker text is dropped, as in the Swift app. The price is green or red for the day (**Color the menu-bar price**, on by default). Hover for a tooltip with every symbol’s price and change.
 
 **Windows** trays only draw an icon. Tickr shows the current symbol’s logo, or a green / red / grey dot when there is no logo. The tooltip lists every symbol with price and change, and the panel holds the full view.
 
@@ -221,9 +221,9 @@ npm run dev
 | Path | What |
 |---|---|
 | `electron/` | Main process: tray, panel window, polling, IPC, prefs storage |
-| `electron/core/` | Pure logic with no Electron imports: Yahoo parsing, prefs, tray text, view models |
+| `electron/core/` | Pure logic with no Electron imports: Yahoo parsing, prefs, ticker logic, view models |
 | `src/ui/` | Panel HTML, CSS, and TypeScript |
-| `scripts/` | `install.sh` (macOS) and `install.ps1` (Windows) |
+| `scripts/` | `install.sh` (macOS) and `install.ps1` (Windows); `screenshots.cjs` and `menu-screenshots.cjs` (documentation screenshots); `screenshots/` (fixture and renderers for them) |
 | `tickr` | macOS status, install, start, stop, and login control |
 | `menubar/` | The original Swift Package Manager app, kept for reference |
 
