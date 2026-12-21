@@ -1,7 +1,7 @@
 {
   "name": "tickr",
   "productName": "Tickr",
-  "version": "0.3.22",
+  "version": "0.3.25",
   "description": "Stock ticker for the macOS menu bar and the Windows system tray",
   "main": "dist-electron/main.js",
   "author": "Kristopher Simmons",
@@ -72,9 +72,5 @@
   },
   "overrides": {
     "minimatch": "^11.0.4"
-  },
-  "allowScripts": {
-    "electron@45.2.3": true,
-    "esbuild@0.25.12": true
   }
 }
