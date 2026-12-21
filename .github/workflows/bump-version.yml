@@ -76,7 +76,12 @@ jobs:
             --subject "chore: release ${VERSION} [skip ci]" \
             --body "Automated patch bump."
           git fetch origin main
-          git tag -f "v${VERSION}" "origin/main"
-          git push origin "v${VERSION}"
+          # Skip the tag when it already exists on the remote, so a re-run does not fail on it.
+          if git ls-remote --exit-code --tags origin "refs/tags/v${VERSION}" >/dev/null 2>&1; then
+            echo "::notice::tag v${VERSION} already exists on origin; skipping tag creation"
+          else
+            git tag "v${VERSION}" "origin/main"
+            git push origin "v${VERSION}"
+          fi
           # Best-effort cleanup over git. A failure here must not fail the release.
           git push origin --delete "chore/release-version" || echo "::warning::could not delete chore/release-version"
