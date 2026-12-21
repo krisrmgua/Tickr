@@ -2,7 +2,7 @@ import { deflateSync } from "node:zlib";
 import { nativeImage, type NativeImage } from "electron";
 import type { Direction } from "./core/ticker";
 
-/** sRGB pastels from the Swift app (TokenPulse), and the saturated system pair. */
+/** sRGB pastels from the Swift app in menubar/, and the saturated system pair. */
 export const COLORS = {
   pastel: { up: "#c7f5c7", down: "#ffc2bf", flat: "#d0d6e2" },
   saturated: { up: "#34c759", down: "#ff3b30", flat: "#d0d6e2" },
