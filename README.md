@@ -243,3 +243,4 @@ The `[skip ci]` marker stops the bump job from looping on its own commit.
 ## License
 
 [MIT](LICENSE). Copyright 2026 Kristopher Simmons.
+
