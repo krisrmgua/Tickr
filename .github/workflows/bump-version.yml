@@ -2,6 +2,8 @@
 # land it via a short-lived PR so this also works with branch protection.
 # Release commits include [skip ci] so this job does not loop.
 #
+# Docs and markdown-only pushes do not cut a release (Patchline finding 224).
+#
 # Bot PRs created with GITHUB_TOKEN do not get workflow checks, so this
 # merges as soon as the PR opens (main still requires a PR; CodeQL still
 # runs on human feature PRs).
@@ -10,6 +12,11 @@ name: bump-version
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - '**.md'
+      - 'docs/**'
+      - 'LICENSE'
+      - '.github/**'
 
 concurrency:
   group: bump-version
